@@ -33,6 +33,17 @@ void solve()
     }
     cout << ans << endl;
 }
+
+void solution2(){
+    int no_of_numbers, temp;
+    cin >> no_of_numbers;
+    unordered_set<int> s;
+    for(int i = 0; i < no_of_numbers; i++){
+        cin >> temp;
+        s.insert(temp);
+    }
+    cout << s.size() << endl;
+}
  
 int32_t main()
 {
