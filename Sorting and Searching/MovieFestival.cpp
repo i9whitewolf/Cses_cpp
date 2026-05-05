@@ -34,6 +34,7 @@ void solve() {
  
     cout << ans << endl;
 }
+
  
 int32_t main(){
     ios::sync_with_stdio(false);
@@ -43,3 +44,4 @@ int32_t main(){
     //cin >> t;
     while(t--) solve();
     return 0;
+}
